@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amit Acharjee | Software and machine learning</title>
+  <meta name="description" content="Amit Acharjee is an R&amp;D Engineer at Orbital Mekatronik Systems, with an M.Tech in Computer Science and Engineering from NIT Silchar.">
+  <meta name="theme-color" content="#d8f36a">
+
+  <!-- Link previews need full addresses. Change these three if the site moves. -->
+  <link rel="canonical" href="https://grey-coder.github.io/">
+  <meta property="og:url" content="https://grey-coder.github.io/">
+  <meta property="og:image" content="https://grey-coder.github.io/assets/og.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Amit Acharjee">
+  <meta property="og:description" content="R&amp;D Engineer at Orbital Mekatronik Systems, with an M.Tech in Computer Science and Engineering from NIT Silchar.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/anek-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to my work</a>
+
+<!-- ============ Hero ============ -->
+<div class="hero" id="top">
+  <header class="top">
+    <a class="mark" href="#top" aria-label="Amit Acharjee, top of page">
+      <svg viewBox="0 0 864 864" width="52" height="52" aria-hidden="true"><path opacity=".25" d="M432 2A430 430 0 0 0 432 862V842A410 410 0 0 1 432 22Z"/><path d="M432 2A430 430 0 0 1 432 862V842A410 410 0 0 0 432 22ZM302.5 296.5 442 591H402L366.5 515H261L277.5 480H350L302.5 380 202.5 591H163ZM561.5 296.5 702 591H662L625.5 515H519L535.5 480H609L541 340ZM530.5 361 551 403 462 588.5 442.5 547Z"/></svg>
+    </a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <h1 class="name"><span>Amit</span> <span>Acharjee</span></h1>
+
+  <div class="intro">
+    <p>I’m an R&amp;D Engineer at Orbital Mekatronik Systems, writing software that talks to industrial hardware. Before that I did an M.Tech in Computer Science and Engineering at NIT Silchar, where I taught models to spot <span class="whole">AI-written</span> text.</p>
+    <p class="actions">
+      <a class="button" href="#work">See my work</a>
+      <a class="quiet" href="#contact">Get in touch</a>
+    </p>
+  </div>
+
+  <div class="tabla">
+    <div class="drum bayan" data-drum="bayan">
+      <img src="assets/bayan.svg" alt="" width="600" height="600">
+      <svg class="beat" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="244"/></svg>
+      <button type="button" aria-label="Left drum of the tabla, the bayan. Plays Ge."></button>
+      <span class="bol" aria-hidden="true"></span>
+    </div>
+    <div class="drum dayan" data-drum="dayan">
+      <img src="assets/dayan.svg" alt="" width="600" height="600">
+      <svg class="beat" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="244"/></svg>
+      <button type="button" aria-label="Right drum of the tabla, the dayan. Plays Na."></button>
+      <span class="bol" aria-hidden="true"></span>
+    </div>
+    <p class="hint">I play tabla too. Tap the drums.</p>
+  </div>
+
+  <!-- Teental: sixteen beats in four groups of four -->
+  <div class="theka" role="group" aria-label="Teental, a cycle of sixteen beats">
+    <button class="play" type="button">
+      <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path class="go" d="M5 2.5v15l12-7.5z"/><path class="halt" d="M4 4h12v12H4z"/></svg>
+      <span>Play teental</span>
+    </button>
+    <ol>
+      <li><button type="button">Dha</button></li>
+      <li><button type="button">Dhin</button></li>
+      <li><button type="button">Dhin</button></li>
+      <li><button type="button">Dha</button></li>
+      <li><button type="button">Dha</button></li>
+      <li><button type="button">Dhin</button></li>
+      <li><button type="button">Dhin</button></li>
+      <li><button type="button">Dha</button></li>
+      <li><button type="button">Dha</button></li>
+      <li><button type="button">Tin</button></li>
+      <li><button type="button">Tin</button></li>
+      <li><button type="button">Ta</button></li>
+      <li><button type="button">Ta</button></li>
+      <li><button type="button">Dhin</button></li>
+      <li><button type="button">Dhin</button></li>
+      <li><button type="button">Dha</button></li>
+    </ol>
+  </div>
+</div>
+
+<main>
+<!-- ============ Work ============ -->
+<section id="work" aria-labelledby="work-title">
+  <div class="band work-head">
+    <h2 id="work-title">Selected work</h2>
+    <a href="https://github.com/Grey-Coder">Everything else is on GitHub</a>
+  </div>
+
+  <!-- Safety light curtain app: current work at Orbital Mekatronik Systems -->
+  <article class="band slc" data-hand="in">
+    <div class="split">
+      <h3>Safety Light Curtain App</h3>
+      <div>
+        <p>This Android app works together with a real product: a safety light curtain, which guards a machine with a row of infrared beams. If a hand breaks one, the machine stops.</p>
+        <p>Over Bluetooth, the app shows all 16 beams live: which are clear or blocked, how strong each signal is and when each one changed. It sends alerts even from the background. It can change settings too, behind a fingerprint or PIN, and it waits for the hardware to confirm.</p>
+        <p class="meta">2026. Flutter, Dart, Bluetooth. Part of my work at Orbital Mekatronik Systems.</p>
+      </div>
+    </div>
+
+    <div class="slc-controls">
+      <div class="choices" role="group" aria-label="Try the light curtain">
+        <button type="button" data-hand="in" aria-pressed="true">Hand in the beams</button>
+        <button type="button" data-hand="out" aria-pressed="false">Hand out</button>
+      </div>
+      <p class="state" role="status">5 beams blocked. The machine has stopped.</p>
+    </div>
+
+    <div class="scene">
+      <div class="curtain" role="img" aria-label="Drawing of a press behind a light curtain. Sixteen beams run between two yellow posts.">
+        <svg class="machine" viewBox="0 0 440 560" aria-hidden="true">
+          <clipPath id="under-crown"><path d="M0 138H440V560H0Z"/></clipPath>
+          <path fill="#1f2b29" d="M60 70H380V560H60Z"/>
+          <g clip-path="url(#under-crown)"><g class="ram">
+            <path fill="#3b4e48" d="M190 0H250V190H190Z"/><path fill="#4a5f57" d="M190 0H204V190H190Z"/>
+            <path fill="#41554e" d="M104 184H336V254H104Z"/><path fill="#566d64" d="M104 184H336V192H104Z"/>
+            <path fill="#2a3936" d="M104 234H336V254H104Z"/><path fill="#a98f34" d="M104 254l20-20h22l-20 20ZM148 254l20-20h22l-20 20ZM192 254l20-20h22l-20 20ZM236 254l20-20h22l-20 20ZM280 254l20-20h22l-20 20ZM324 254l12-12v12Z"/>
+            <path fill="#5d7268" d="M156 254H284V278H156Z"/>
+          </g></g>
+          <path fill="#2a3936" d="M30 100H100V560H30ZM340 100H410V560H340Z"/><path fill="#35463f" d="M30 100H42V560H30ZM340 100H352V560H340Z"/>
+          <path fill="#30413d" d="M14 52a10 10 0 0 1 10-10H416a10 10 0 0 1 10 10V138H14Z"/><path fill="#41554e" d="M14 56V52a10 10 0 0 1 10-10H416a10 10 0 0 1 10 10V56Z"/>
+          <path fill="#1f2b29" d="M34 74h10v10H34ZM34 106h10v10H34ZM396 74h10v10H396ZM396 106h10v10H396Z"/>
+          <path fill="#30413d" d="M14 432H426V560H14Z"/><path fill="#41554e" d="M14 432H426V444H14Z"/>
+          <path fill="#4a5f57" d="M132 402H308V432H132Z"/><path fill="#6f867b" d="M172 390H268V402H172Z"/>
+          <path fill="#41554e" d="M352 32H376V42H352Z"/><path class="lamp stop" d="M354 4H374V17H354Z"/><path class="lamp go" d="M354 18.5H374V31.5H354Z"/>
+        </svg>
+        <span class="post"></span><span class="post right"></span>
+        <div class="field">
+          <div class="beams"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="cut"></i><i class="cut"></i><i class="cut"></i><i class="cut"></i><i class="cut"></i><i></i><i></i><i></i><i></i></div>
+          <svg class="hand" viewBox="0 0 138 172" aria-hidden="true">
+            <path fill="#8fbccb" d="M46 138H112L117 172H41Z"/><path fill="#b4d9e3" d="M46 138H98L101 172H41Z"/><path fill="none" stroke="#6f9fb0" stroke-width="2.5" d="M55 142L52 170M66 142L65 170M78 142V170M90 142L91 170M102 142L105 170"/>
+            <path fill="#e6dcc3" d="M42 134C28 126 16 108 10 91C5 76 21 68 28 80C33 89 37 94 44 98Z"/>
+            <path fill="#f5efdf" d="M39 100V37a11 11 0 0 1 22 0V19.5a11.5 11.5 0 0 1 23 0V29a11 11 0 0 1 22 0V51.5a9.5 9.5 0 0 1 19 0V116C125 132 118 141 110 144H51C43 138 39 128 39 116Z"/>
+            <path fill="#d8ccac" d="M106 60V51.5a9.5 9.5 0 0 1 19 0V116C125 132 118 141 110 144H94C104 134 106 122 106 104Z"/>
+            <path fill="#ff7657" d="M39 58V37a11 11 0 0 1 22 0V58ZM61 42V19.5a11.5 11.5 0 0 1 23 0V42ZM84 50V29a11 11 0 0 1 22 0V50ZM106 70V51.5a9.5 9.5 0 0 1 19 0V70ZM15 101C13 98 11 94 10 91C5 76 21 68 28 80C30 84 32 87 34 90Z"/>
+            <path fill="#d94a30" d="M54 58V37a11 11 0 0 0-4-10.6A11 11 0 0 1 61 37V58ZM77 42V19.5A11.5 11.5 0 0 0 72 8.2A11.5 11.5 0 0 1 84 19.5V42ZM99 50V29a11 11 0 0 0-4.5-10.9A11 11 0 0 1 106 29V50ZM119 70V51.5a9.5 9.5 0 0 0-3-9.4A9.5 9.5 0 0 1 125 51.5V70Z"/>
+            <path fill="none" stroke="#bcae88" stroke-width="2.5" stroke-linecap="round" d="M61 60V98M84 52V98M106 72V100M45 108q5-4 10 0M67 105q5-4 11 0M89 107q5-4 10 0"/>
+          </svg>
+        </div>
+      </div>
+
+      <p class="link"><svg viewBox="0 0 64 104" width="64" height="104" aria-hidden="true"><path d="M8 34a26 26 0 0 1 0 36M24 20a46 46 0 0 1 0 64M40 6a66 66 0 0 1 0 92"/></svg>Bluetooth</p>
+
+      <div class="phone" role="img" aria-label="Drawing of the app on a phone. It shows an alert, the status of all 16 channels and a list of events.">
+        <div class="screen">
+          <p class="alert"><b>Safety curtain breached</b><span>5 channels blocked</span></p>
+          <p class="label">Channel status</p>
+          <ol class="leds"><li>CH-1</li><li>CH-2</li><li>CH-3</li><li>CH-4</li><li>CH-5</li><li>CH-6</li><li>CH-7</li><li class="cut">CH-8</li><li class="cut">CH-9</li><li class="cut">CH-10</li><li class="cut">CH-11</li><li class="cut">CH-12</li><li>CH-13</li><li>CH-14</li><li>CH-15</li><li>CH-16</li></ol>
+          <p class="label">Event history</p>
+          <ol class="log"><li class="cut"><time>10:42:07</time> CH-12 blocked</li><li class="cut"><time>10:42:07</time> CH-11 blocked</li><li class="cut"><time>10:42:07</time> CH-10 blocked</li><li class="cut"><time>10:42:07</time> CH-9 blocked</li></ol>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- M.Tech thesis -->
+  <article class="band thesis">
+    <div class="split">
+      <h3>Detecting and Humanizing AI Text</h3>
+      <div>
+        <p>My M.Tech thesis, in the Computer Science and Engineering department at NIT Silchar, looked at AI writing from both sides: how to detect it, and how to make it read as if a person wrote it.</p>
+        <p>To detect it, I fine-tuned Mistral 7B with LoRA and built a far lighter detector that scores 14 traits of the writing itself. To humanize it, I used linguistic techniques, from homoglyph substitution to a LoRA fine-tuned <span class="whole">Phi-3-mini</span> that rewrites the text.</p>
+        <p class="meta">2026. Python, Hugging Face Transformers, LoRA, <span class="whole">scikit-learn</span>, NLTK</p>
+      </div>
+    </div>
+
+    <figure class="rhythm">
+      <figcaption>
+        <h4>Writing has a rhythm</h4>
+        <p>People mix long and short sentences more than AI does, and that is one of the 14 traits. Here a person and ChatGPT explain information retrieval, one sentence to a line. Both average 19 words a sentence. Press play to hear them on the tabla: every word is a stroke, and every sentence starts on Dha.</p>
+      </figcaption>
+      <div class="voice person">
+        <div class="voice-head">
+          <button class="hear" type="button" aria-label="Play the person’s answer"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path class="go" d="M5 2.5v15l12-7.5z"/><path class="halt" d="M4 4h12v12H4z"/></svg></button>
+          <h5>A person</h5><p>9 to 33 words a sentence</p>
+        </div>
+        <ol>
+          <li style="--n:29"><span>Information retrieval (IR) in computing and information science is the process of obtaining information system resources that are relevant to an information need from a collection of those resources.</span></li>
+          <li style="--n:10"><span>Searches can be based on full-text or other content-based indexing.</span></li>
+          <li style="--n:33"><span>Information retrieval is the science of searching for information in a document, searching for documents themselves, and also searching for the metadata that describes data, and for databases of texts, images or sounds.</span></li>
+          <li style="--n:14"><span>Automated information retrieval systems are used to reduce what has been called information overload.</span></li>
+          <li style="--n:21"><span>An IR system is a software system that provides access to books, journals and other documents; stores and manages those documents.</span></li>
+          <li style="--n:9"><span>Web search engines are the most visible IR applications.</span></li>
+        </ol>
+        <p class="now" aria-hidden="true"><span class="on">Information retrieval (IR) in computing and information science is the process of obtaining information system resources that are relevant to an information need from a collection of those resources.</span></p>
+      </div>
+      <div class="voice ai">
+        <div class="voice-head">
+          <button class="hear" type="button" aria-label="Play ChatGPT’s answer"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path class="go" d="M5 2.5v15l12-7.5z"/><path class="halt" d="M4 4h12v12H4z"/></svg></button>
+          <h5>ChatGPT</h5><p>14 to 23 words a sentence</p>
+        </div>
+        <ol>
+          <li style="--n:20"><span>Information retrieval (IR) is the process of searching for and retrieving information from a collection of documents or a database.</span></li>
+          <li style="--n:17"><span>It is a field of computer science that deals with the organization, storage, and retrieval of information.</span></li>
+          <li style="--n:16"><span>In information retrieval systems, a user inputs a query, which is a request for specific information.</span></li>
+          <li style="--n:20"><span>The system searches through its collection of documents and returns a list of documents that are relevant to the query.</span></li>
+          <li style="--n:23"><span>The relevance of a document is determined by how well it matches the query and how closely it addresses the user’s information needs.</span></li>
+          <li style="--n:18"><span>There are many different approaches to information retrieval, including Boolean retrieval, vector space model, and latent semantic indexing.</span></li>
+          <li style="--n:22"><span>These approaches use different algorithms and techniques to rank the relevance of documents and return the most relevant ones to the user.</span></li>
+          <li style="--n:17"><span>Information retrieval is used in many different applications, such as search engines, library catalogs, and online databases.</span></li>
+          <li style="--n:14"><span>It is an important tool for finding and organizing information in the digital age.</span></li>
+        </ol>
+        <p class="now" aria-hidden="true"><span class="on">Information retrieval (IR) is the process of searching for and retrieving information from a collection of documents or a database.</span></p>
+      </div>
+      <p class="note">Both answers are from <a href="https://huggingface.co/datasets/Hello-SimpleAI/HC3">HC3</a>, the dataset the detector was first trained on. The person’s is from Wikipedia. <a class="whole" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+    </figure>
+
+    <div class="findings">
+      <section>
+        <h4>Spotting it</h4>
+        <p>How well each measure tells AI text from human text (AUROC). 0.5 is guessing and 1 is perfect. The last row combines all 14 traits in a random forest.</p>
+        <ul class="scale" style="--from:.5" data-mid="Guessing">
+          <li style="--v:.73"><i></i><span>Perplexity, how predictable the words are</span> <b>0.73</b></li>
+          <li style="--v:.76"><i></i><span>Burstiness, how much that varies</span> <b>0.76</b></li>
+          <li style="--v:.8"><i></i><span>Both together</span> <b>0.80</b></li>
+          <li style="--v:.93" class="mine"><i></i><span>All 14 traits</span> <b>0.93</b></li>
+        </ul>
+      </section>
+      <section>
+        <h4>Swapping letters</h4>
+        <p>Homoglyph substitution swaps letters for lookalikes. You read the same word, but a detector sees different characters. It is easy to filter out.</p>
+        <div class="twins" role="img" aria-label="The word copy written twice. The second time, all four letters are Cyrillic letters that look the same.">
+          <p><span>c<small>U+0063</small></span><span>o<small>U+006F</small></span><span>p<small>U+0070</small></span><span>y<small>U+0079</small></span></p>
+          <p><span>с<small>U+0441</small></span><span>о<small>U+043E</small></span><span>р<small>U+0440</small></span><span>у<small>U+0443</small></span></p>
+        </div>
+      </section>
+      <section>
+        <h4>Rewriting it</h4>
+        <p>How sure my detector is that a text is AI, averaged over 50 texts. Below 0.5 it says human. My rewrite also kept the meaning better than <span class="whole">GPT-4’s</span> (BERTScore 0.88 against 0.84).</p>
+        <ul class="scale" style="--from:.81" data-mid="Cut-off">
+          <li style="--v:.81"><i></i><span>As the AI wrote it</span> <b>0.81</b></li>
+          <li style="--v:.55"><i></i><span>Paraphrased by GPT-4</span> <b>0.55</b></li>
+          <li style="--v:.47" class="mine"><i></i><span>Rewritten by my Phi-3-mini</span> <b>0.47</b></li>
+        </ul>
+      </section>
+    </div>
+  </article>
+
+  <!-- Network Intrusion Detection System -->
+  <article class="band nids">
+    <div class="nids-text">
+      <h3>Network Intrusion Detection System</h3>
+      <div>
+        <p>Seven classifiers learn to separate normal traffic from four families of attack, using 494,021 connections from the KDD Cup 1999 data. A random forest did best, labelling 99.97% of 163,027 unseen connections correctly.</p>
+        <p class="meta">2024. Python, scikit-learn, pandas, seaborn</p>
+        <a class="button on-dark" href="https://github.com/Grey-Coder/Network_Intrusion_Detection_System">Code on GitHub</a>
+      </div>
+    </div>
+
+    <figure class="traffic">
+      <figcaption>What the models had to learn from.<br>One dot is 500 connections.</figcaption>
+      <dl class="rare">
+        <div><dt>Probe</dt><dd>4,107</dd></div>
+        <div><dt>Remote to local</dt><dd>1,126</dd></div>
+        <div><dt>User to root</dt><dd>52 <small>a tenth of one dot</small></dd></div>
+      </dl>
+      <!-- 988 dots. Wide: 76 columns of 13, filled down each column. Narrow: 38 rows of 26, filled along each row. -->
+      <svg class="dots wide" viewBox="0 0 76 13" role="img" aria-label="Dot chart of the training data by type of connection. Denial of service fills about four fifths of the dots, normal traffic most of the rest, and the three rarer attacks share the last ten dots."><path class="dos" d="M0.5 0.5v12.05M1.5 0.5v12.05M2.5 0.5v12.05M3.5 0.5v12.05M4.5 0.5v12.05M5.5 0.5v12.05M6.5 0.5v12.05M7.5 0.5v12.05M8.5 0.5v12.05M9.5 0.5v12.05M10.5 0.5v12.05M11.5 0.5v12.05M12.5 0.5v12.05M13.5 0.5v12.05M14.5 0.5v12.05M15.5 0.5v12.05M16.5 0.5v12.05M17.5 0.5v12.05M18.5 0.5v12.05M19.5 0.5v12.05M20.5 0.5v12.05M21.5 0.5v12.05M22.5 0.5v12.05M23.5 0.5v12.05M24.5 0.5v12.05M25.5 0.5v12.05M26.5 0.5v12.05M27.5 0.5v12.05M28.5 0.5v12.05M29.5 0.5v12.05M30.5 0.5v12.05M31.5 0.5v12.05M32.5 0.5v12.05M33.5 0.5v12.05M34.5 0.5v12.05M35.5 0.5v12.05M36.5 0.5v12.05M37.5 0.5v12.05M38.5 0.5v12.05M39.5 0.5v12.05M40.5 0.5v12.05M41.5 0.5v12.05M42.5 0.5v12.05M43.5 0.5v12.05M44.5 0.5v12.05M45.5 0.5v12.05M46.5 0.5v12.05M47.5 0.5v12.05M48.5 0.5v12.05M49.5 0.5v12.05M50.5 0.5v12.05M51.5 0.5v12.05M52.5 0.5v12.05M53.5 0.5v12.05M54.5 0.5v12.05M55.5 0.5v12.05M56.5 0.5v12.05M57.5 0.5v12.05M58.5 0.5v12.05M59.5 0.5v12.05M60.5 0.5v2.05"/><path class="normal" d="M60.5 3.5v9.05M61.5 0.5v12.05M62.5 0.5v12.05M63.5 0.5v12.05M64.5 0.5v12.05M65.5 0.5v12.05M66.5 0.5v12.05M67.5 0.5v12.05M68.5 0.5v12.05M69.5 0.5v12.05M70.5 0.5v12.05M71.5 0.5v12.05M72.5 0.5v12.05M73.5 0.5v12.05M74.5 0.5v12.05M75.5 0.5v2.05"/><path class="probe" d="M75.5 3.5v7.05"/><path class="r2l" d="M75.5 11.5v1.05"/></svg>
+      <svg class="dots narrow" viewBox="0 0 26 38" aria-hidden="true"><path class="dos" d="M0.5 0.5h25.05M0.5 1.5h25.05M0.5 2.5h25.05M0.5 3.5h25.05M0.5 4.5h25.05M0.5 5.5h25.05M0.5 6.5h25.05M0.5 7.5h25.05M0.5 8.5h25.05M0.5 9.5h25.05M0.5 10.5h25.05M0.5 11.5h25.05M0.5 12.5h25.05M0.5 13.5h25.05M0.5 14.5h25.05M0.5 15.5h25.05M0.5 16.5h25.05M0.5 17.5h25.05M0.5 18.5h25.05M0.5 19.5h25.05M0.5 20.5h25.05M0.5 21.5h25.05M0.5 22.5h25.05M0.5 23.5h25.05M0.5 24.5h25.05M0.5 25.5h25.05M0.5 26.5h25.05M0.5 27.5h25.05M0.5 28.5h25.05M0.5 29.5h25.05M0.5 30.5h2.05"/><path class="normal" d="M3.5 30.5h22.05M0.5 31.5h25.05M0.5 32.5h25.05M0.5 33.5h25.05M0.5 34.5h25.05M0.5 35.5h25.05M0.5 36.5h25.05M0.5 37.5h15.05"/><path class="probe" d="M16.5 37.5h7.05"/><path class="r2l" d="M24.5 37.5h1.05"/></svg>
+      <dl class="bulk">
+        <div class="dos"><dt>Denial of service</dt><dd>391,458</dd></div>
+        <div class="normal"><dt>Normal traffic</dt><dd>97,278</dd></div>
+      </dl>
+    </figure>
+
+    <p class="models-title">Accuracy on the test set</p>
+    <ol class="models">
+      <li><strong>99.97%</strong> Random forest</li>
+      <li><strong>99.90%</strong> Nearest neighbours</li>
+      <li><strong>99.88%</strong> Support vector machine</li>
+      <li><strong>99.35%</strong> Logistic regression</li>
+      <li><strong>99.05%</strong> Decision tree</li>
+      <li><strong>98.95%</strong> Linear discriminant</li>
+      <li><strong>87.90%</strong> Naive Bayes</li>
+    </ol>
+  </article>
+
+  <div class="pair">
+    <!-- Facial Recognition System -->
+    <article class="panel face">
+      <h3>Facial Recognition System</h3>
+      <p>A desktop app that learns a face from about 300 webcam frames, then picks that person out live. A Viola–Jones cascade finds the face, and a local binary pattern model decides whose it is. It reached 95.6% accuracy in facial feature detection.</p>
+      <p class="meta">2023. Python, OpenCV, Keras, Tkinter</p>
+      <a class="button" href="https://github.com/Grey-Coder/faceRecognition">Code on GitHub</a>
+
+      <div class="demo" data-feature="cheeks">
+        <div class="choices" role="group" aria-label="Light and dark patterns the detector looks for">
+          <button type="button" data-feature="cheeks" aria-pressed="true">Eyes darker than cheeks</button>
+          <button type="button" data-feature="nose" aria-pressed="false">Nose lighter than eyes</button>
+        </div>
+        <svg class="portrait" viewBox="0 0 640 500" role="img" aria-label="Drawing of a face inside a detection frame, with light and dark rectangles laid over the eyes.">
+          <path fill="#17201f" d="M70 500C82 440 156 412 262 392H378C484 412 558 440 570 500Z"/>
+          <path fill="#a891c1" d="M266 322H374V404C350 432 290 432 266 404Z"/>
+          <path fill="#6d5688" d="M266 336C300 382 344 380 374 334V366C344 404 298 402 266 372Z"/>
+          <ellipse cx="206" cy="244" rx="17" ry="29" fill="#e3d7ee"/>
+          <ellipse cx="434" cy="244" rx="17" ry="29" fill="#7d6699"/>
+          <path fill="#f7f2fb" d="M208 206C208 122 254 86 320 86S432 122 432 206C432 300 388 372 320 372S208 300 208 206Z"/>
+          <path fill="#bba8d1" d="M320 86C386 86 432 122 432 206C432 300 388 372 320 372C340 346 344 322 336 296L350 284L327 198C328 160 324 122 320 86Z"/>
+          <path fill="#17201f" d="M203 222C168 118 226 40 326 40C426 40 474 116 437 222C434 190 424 170 404 152C352 172 280 164 246 134C222 154 208 186 203 222Z"/>
+          <path fill="none" stroke="#4a5a55" stroke-width="7" stroke-linecap="round" d="M224 116C240 84 268 66 302 60"/>
+          <path fill="none" stroke="#17201f" stroke-width="10" stroke-linecap="round" d="M232 202C250 189 276 188 296 197M346 197C366 188 392 189 410 202"/>
+          <path fill="#fff" d="M236 232C252 216 280 216 296 232C280 246 252 246 236 232ZM346 232C362 216 390 216 406 232C390 246 362 246 346 232Z"/>
+          <circle cx="267" cy="230" r="10.5" fill="#17201f"/><circle cx="375" cy="230" r="10.5" fill="#17201f"/>
+          <path fill="#6d5688" d="M282 319C298 311 311 314 321 316C331 314 344 311 360 319C346 340 296 340 282 319Z"/>
+          <path fill="none" stroke="#17201f" stroke-width="3.5" stroke-linecap="round" d="M273 314C290 325 352 325 369 314"/>
+          <path class="grid" d="M162 74H478M162 113.5H478M162 153H478M162 192.5H478M162 232H478M162 271.5H478M162 311H478M162 350.5H478M162 390H478M162 74V390M201.5 74V390M241 74V390M280.5 74V390M320 74V390M359.5 74V390M399 74V390M438.5 74V390M478 74V390"/>
+          <path class="corners" d="M162 128V74H216M424 74H478V128M478 336V390H424M216 390H162V336"/>
+          <g class="haar cheeks"><rect x="220" y="206" width="200" height="44" fill="#17201f"/><rect x="220" y="250" width="200" height="44" fill="#fff"/><rect class="edge" x="220" y="206" width="200" height="88"/></g>
+          <g class="haar nose"><rect x="226" y="206" width="70" height="52" fill="#17201f"/><rect x="296" y="206" width="50" height="52" fill="#fff"/><rect x="346" y="206" width="70" height="52" fill="#17201f"/><rect class="edge" x="226" y="206" width="190" height="52"/></g>
+        </svg>
+      </div>
+    </article>
+
+    <!-- Code Craft -->
+    <article class="panel craft">
+      <h3>Code Craft</h3>
+      <p>A code editor for beginners where several people write in the same file at the same time. I built the interface in React and integrated the rest of the stack with it.</p>
+      <p class="meta">2023. React, JavaScript, Socket.IO, HTML, CSS</p>
+
+      <div class="editor" role="img" aria-label="Illustration of two people typing in the same file at once.">
+        <div class="tabs"><span>teental.js</span></div>
+        <div class="code">
+<span class="line"><i>// sixteen beats</i></span>
+<span class="line"><b>const</b> theka = [</span>
+<span class="line" data-typist="a"><span>  <em>"dha"</em>, <em>"dhin"</em>, <em>"dhin"</em>, <em>"dha"</em>,</span></span>
+<span class="line" data-typist="a"><span>  <em>"dha"</em>, <em>"dhin"</em>, <em>"dhin"</em>, <em>"dha"</em>,</span></span>
+<span class="line" data-typist="a"><span>  <em>"dha"</em>, <em>"tin"</em>, <em>"tin"</em>, <em>"ta"</em>,</span></span>
+<span class="line" data-typist="a"><span>  <em>"ta"</em>, <em>"dhin"</em>, <em>"dhin"</em>, <em>"dha"</em>,</span><span class="caret a"><span>You</span></span></span>
+<span class="line">];</span>
+<span class="line"></span>
+<span class="line" data-typist="b"><span><b>export function</b> bol(beat) {</span></span>
+<span class="line" data-typist="b"><span>  <b>return</b> theka[beat % 16];</span><span class="caret b"><span>Friend</span></span></span>
+<span class="line">}</span>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <!-- CineBot -->
+  <article class="band cine">
+    <div>
+      <h3>CineBot</h3>
+      <p>A chatbot that suggests a film when you name a genre, in English or Bengali. Rasa works out what you asked for and Flask serves the chat page.</p>
+      <p class="meta">2025. Python, Rasa, Flask</p>
+      <a class="button" href="https://github.com/Grey-Coder/CineBot">Code on GitHub</a>
+    </div>
+    <div class="chat">
+      <div class="choices" role="group" aria-label="Pick a genre">
+        <button type="button" data-genre="action" aria-pressed="false">Action</button>
+        <button type="button" data-genre="comedy" aria-pressed="false">Comedy</button>
+        <button type="button" data-genre="drama" aria-pressed="false">Drama</button>
+        <button type="button" data-genre="scifi" aria-pressed="true">Sci-fi</button>
+        <button type="button" data-genre="horror" aria-pressed="false">Horror</button>
+      </div>
+      <div class="threads" aria-live="polite">
+        <div class="thread" data-lang="en">
+          <p class="you">Sci-fi sounds interesting.</p>
+          <p class="bot">If you’re in the mood for Sci-fi movies, I recommend Interstellar!</p>
+        </div>
+        <div class="thread" data-lang="bn" lang="bn">
+          <p class="you">সাই-ফাই সিনেমা দেখতে ইচ্ছা করছে</p>
+          <p class="bot">আপনি সাই-ফাই ধরণের সিনেমা দেখতে চাইছেন? আমি পরামর্শ দিচ্ছি ইন্টারস্টেলার!</p>
+        </div>
+      </div>
+      <p class="note">These phrases and replies come from the bot’s own files.</p>
+    </div>
+  </article>
+</section>
+
+<!-- ============ About ============ -->
+<section id="about" class="band about" aria-labelledby="about-title">
+  <div class="about-text">
+    <h2 id="about-title">About</h2>
+    <p class="lead">I like making complicated ideas feel simple. My work sits between software, machine learning and industrial hardware, and I care about the small details that make something pleasant to use.</p>
+    <p>I’m from Assam and now live in Mumbai. Away from the screen I play tabla and draw.</p>
+  </div>
+  <div class="history">
+    <h3>Experience</h3>
+    <ul>
+      <li>
+        <span class="when">Jun 2026 to now</span>
+        <div><strong>R&amp;D Engineer, Orbital Mekatronik Systems Pvt. Ltd.</strong>
+        <p>I built the Android app for a safety light curtain and am currently working with the EtherCAT and EtherNet/IP industrial protocols.</p></div>
+      </li>
+      <li>
+        <span class="when">Jul to Oct 2023</span>
+        <div><strong>Cloud Computing Intern, NIELIT Guwahati</strong>
+        <p>Three months of cloud training, with a project on AWS using S3, EC2 and VPC.</p></div>
+      </li>
+      <li>
+        <span class="when">Oct to Dec 2022</span>
+        <div><strong>Web Development Intern, Internshala Trainings</strong>
+        <p>Full-stack web development with React, ending in a working site. Named Best Intern with a score of 98%.</p></div>
+      </li>
+    </ul>
+    <h3>Education</h3>
+    <ul>
+      <li>
+        <span class="when">2024 to 2026</span>
+        <div><strong>M.Tech, Computer Science and Engineering</strong>
+        <p>National Institute of Technology Silchar. Completed in May 2026, with a thesis on detecting and humanizing <span class="whole">AI-generated</span> text.</p></div>
+      </li>
+      <li>
+        <span class="when">2020 to 2024</span>
+        <div><strong>B.Tech, Computer Science and Engineering</strong>
+        <p>Barak Valley Engineering College, Karimganj. CGPA 8.18.</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ Skills ============ -->
+<section id="skills" class="band skills" aria-labelledby="skills-title">
+  <h2 id="skills-title">Skills</h2>
+  <dl>
+    <div><dt>Languages</dt><dd>Python, Java, C, C++, JavaScript, Dart, PHP, SQL</dd></div>
+    <div><dt>Protocols</dt><dd>EtherCAT, EtherNet/IP, SPI, UART, Bluetooth</dd></div>
+    <div><dt>Hardware</dt><dd>Embedded C and C++</dd></div>
+    <div><dt>Machine learning</dt><dd>Hugging Face Transformers, LoRA fine-tuning, scikit-learn, NLTK, pandas, NumPy, OpenCV, Rasa</dd></div>
+    <div><dt>Web and mobile</dt><dd>React, HTML, CSS, Bootstrap, Flask, Flutter</dd></div>
+    <div><dt>Cloud and data</dt><dd>AWS S3, EC2 and VPC, MySQL</dd></div>
+  </dl>
+</section>
+</main>
+
+<!-- ============ Contact ============ -->
+<footer id="contact" class="contact">
+  <h2>Get in touch</h2>
+  <p>I’m open to collaborations on software and machine learning projects.</p>
+  <a class="email" href="mailto:amitacharjee06@gmail.com">amitacharjee06<wbr>@gmail.com</a>
+  <div class="links">
+    <button class="button" id="copy" type="button" data-email="amitacharjee06@gmail.com">Copy email address</button>
+    <a href="https://www.linkedin.com/in/amit--acharjee/">LinkedIn</a>
+    <a href="https://github.com/Grey-Coder">GitHub</a>
+  </div>
+  <p class="small"><span>© 2026 Amit Acharjee</span> <a href="#top">Back to top</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
